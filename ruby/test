@@ -1,0 +1,324 @@
+<div class="<%= request.url =~ /partner/i ? "partner-header-wrap" : "site-header-wrap" %>">
+      <header id="<%= @header_id %>" class="container clearfix row" role="branding">
+        <a class="logo-replace" href="/">
+        
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 21.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" height="60px" id="Crown_Castle_Logo" xmlns=http://www.w3.org/2000/svg xmlns:xlink=http://www.w3.org/1999/xlink x="0px"
+     y="0px" viewBox="0 0 2726 824" style="enable-background:new 0 0 2726 824;" xml:space="preserve">
+<style type="text/css">
+    .st0{fill:#fff;}
+    .st1{fill:#fff;}
+    .st2{display:none;}
+</style>
+<g id="CC_Logo">
+    <g>
+        <path class="st0" d="M1208.6,596.3c-48.8,46.1-112.8,71.5-180,71.5c-66.5,0-130-24.9-178.6-70.2c-17-15.8-43.6-14.9-59.4,2.1
+            c-15.8,17-14.9,43.6,2.1,59.4c64.3,59.8,148,92.8,235.9,92.8c88.7,0,173.1-33.5,237.6-94.4c16.9-15.9,17.6-42.5,1.7-59.4
+            C1252.1,581.2,1225.5,580.4,1208.6,596.3z"/>
+        <path class="st0" d="M1024.5,143.1c69.1,0,134.3,26.6,183.6,75c3.1,3.1,6.6,5.5,10.3,7.4c16.2,8.4,37,6.1,50.2-7.4
+            c16.2-16.6,14.9-43.7-1.7-60c-65.1-63.9-151.2-99-242.4-99c-89.9,0-175.1,34.3-239.9,96.6c-64.3,61.8-101.9,144.7-106,233.6
+            l-4.5,45.3c-14.7,132.8-126.7,233-260.6,233c-144.6,0-262.2-117.6-262.2-262.2c0-144.6,117.6-262.2,262.2-262.2
+            c69.1,0,134.3,26.6,183.6,75c16.6,16.2,43.2,16,59.4-0.6c16.2-16.6,16-43.2-0.6-59.4c-65.1-63.9-151.2-99-242.4-99
+            c-46.7,0-92.1,9.2-134.8,27.2c-41.2,17.4-78.3,42.4-110,74.2c-31.8,31.8-56.7,68.8-74.2,110c-18.1,42.7-27.2,88.1-27.2,134.8
+            c0,46.7,9.2,92.1,27.2,134.8c17.4,41.2,42.4,78.3,74.2,110c31.8,31.8,68.8,56.7,110,74.2c42.7,18.1,88.1,27.2,134.8,27.2
+            c85.8,0,168.1-31.6,231.8-89c63.2-57,103.1-134.7,112.4-219l4.7-47.1l0.2-2.4C768.4,253.4,883.5,143.1,1024.5,143.1z"/>
+    </g>
+</g>
+<g id="Crown">
+    <g>
+        <g>
+            <path class="st1" d="M1567.7,614.5c-0.1-0.1-0.3-0.1-0.4,0c-19.3,18-36.9,29.2-65.1,29.2c-42.6,0-74.8-34.5-74.8-80.3v-0.7
+                c0-44.9,32.9-80,74.8-80c22.9,0,42.5,8.7,63.5,28.2c0.1,0,0.1,0.1,0.2,0.1c0.1,0,0.1,0,0.2-0.1l25.7-29.6c0.1-0.1,0.1-0.3,0-0.4
+                c-18.4-17.5-43.3-35.5-89.2-35.5c-32.9,0-63,12.3-84.7,34.7c-21.2,21.8-32.9,51.4-32.9,83.3v0.6c0,31.9,11.7,61.4,33.1,83.2
+                c21.5,22,51,34.1,82.9,34.1c20.3,0,37.8-3.6,53.3-10.9c13.6-6.4,26-15.8,39.2-29.5c0.1-0.1,0.1-0.3,0-0.4L1567.7,614.5z
+                 M1409.5,636.9c0.1,0.1,0.1,0.2,0.2,0.2C1409.6,637.1,1409.5,637,1409.5,636.9z M1411.1,639c0.2,0.2,0.4,0.5,0.6,0.7
+                C1411.5,639.5,1411.3,639.3,1411.1,639z M1412.8,641.1c0.3,0.3,0.5,0.6,0.8,0.9C1413.3,641.7,1413.1,641.4,1412.8,641.1z
+                 M1414.6,643.2c0.2,0.3,0.5,0.5,0.7,0.8C1415.1,643.7,1414.9,643.5,1414.6,643.2z M1416.5,645.3c0.2,0.2,0.3,0.3,0.5,0.5
+                C1416.8,645.6,1416.7,645.4,1416.5,645.3z M1418.5,647.3C1418.5,647.4,1418.6,647.4,1418.5,647.3
+                C1418.6,647.4,1418.5,647.4,1418.5,647.3z"/>
+            <path class="st1" d="M2455.1,640.5h-119.3V449.7c0-0.2-0.1-0.3-0.3-0.3h-40c-0.2,0-0.3,0.1-0.3,0.3v227.5c0,0.2,0.1,0.3,0.3,0.3
+                h159.6c0.2,0,0.3-0.1,0.3-0.3v-36.4C2455.4,640.6,2455.3,640.5,2455.1,640.5z"/>
+            <path class="st1" d="M2667,641.1h-130v-60.5h113.8c0.2,0,0.3-0.1,0.3-0.3v-35.7c0-0.2-0.1-0.3-0.3-0.3H2537v-58.6h128.4
+                c0.2,0,0.3-0.1,0.3-0.3v-35.7c0-0.2-0.1-0.3-0.3-0.3h-168.7c-0.2,0-0.3,0.1-0.3,0.3v227.5c0,0.2,0.1,0.3,0.3,0.3H2667
+                c0.2,0,0.3-0.1,0.3-0.3v-35.8C2667.3,641.2,2667.2,641.1,2667,641.1z"/>
+            <path class="st1" d="M2253.3,449.4h-184.6c-0.2,0-0.3,0.1-0.3,0.3v37c0,0.2,0.1,0.3,0.3,0.3h71.9v190.2c0,0.2,0.1,0.3,0.3,0.3
+                h40.3c0.2,0,0.3-0.1,0.3-0.3V487h71.9c0.2,0,0.3-0.1,0.3-0.3v-37C2253.6,449.5,2253.5,449.4,2253.3,449.4z"/>
+            <path class="st1" d="M2024.6,568.5c-11.5-9.8-28.8-17.3-54.5-23.6c-42.4-10.1-54.1-17.7-54.1-35.5v-0.6c0-7.4,3.4-14.1,9.6-18.9
+                c6.7-5.1,16-7.8,27.1-7.8c20.4,0,40.5,7.6,61.6,23.3c0.1,0,0.1,0.1,0.2,0.1c0.1,0,0.1-0.1,0.2-0.1l21.4-30.2
+                c0.1-0.1,0.1-0.3-0.1-0.4c-24-19.3-51.1-28.7-82.7-28.7c-22,0-41.9,6.5-56,18.4c-14.2,12-22,28.9-22,47.8v0.6
+                c0,20.3,6.3,34.7,19.8,45.5c11.5,9.2,28.3,15.9,56.1,22.7c43.5,10,51.1,19.1,51.1,34.5v0.7c0,16.9-16.1,28.3-40,28.3
+                c-26,0-48.1-9.1-71.6-29.5c-0.1,0-0.1-0.1-0.2-0.1c-0.1,0-0.1,0-0.2,0.1l-24.1,28.6c-0.1,0.1-0.1,0.3,0,0.4
+                c26.7,23.9,59.6,36.5,95.1,36.5c49.5,0,81.5-26.8,81.5-68.2v-0.7C2043,593.4,2037,579.2,2024.6,568.5z"/>
+            <path class="st1" d="M1746.9,447.9c0-0.1-0.1-0.2-0.3-0.2h-37c-0.1,0-0.2,0.1-0.3,0.2L1609.3,677c0,0.1,0,0.2,0,0.3
+                c0,0.1,0.1,0.1,0.2,0.1h40.9c0.1,0,0.2-0.1,0.3-0.2l23.3-54.8h107.2l23,54.8c0,0.1,0.1,0.2,0.3,0.2h42.2c0,0,0,0,0,0
+                c0.2,0,0.3-0.1,0.3-0.3c0-0.1,0-0.1-0.1-0.2L1746.9,447.9z M1766.4,586.5h-77.5l38.6-90L1766.4,586.5z"/>
+        </g>
+        <g>
+            <path class="st1" d="M2434.6,143.3h-41.5c-0.1,0-0.2,0.1-0.3,0.2l-53.5,166.2l-55.1-166.8c0-0.1-0.1-0.2-0.3-0.2h-33.5
+                c-0.1,0-0.2,0.1-0.3,0.2l-55.1,166.8l-53.5-166.2c0-0.1-0.1-0.2-0.3-0.2h-42.8c-0.1,0-0.2,0-0.2,0.1c-0.1,0.1-0.1,0.2,0,0.2
+                l78.5,226.8c0,0.1,0.1,0.2,0.3,0.2h34.1c0.1,0,0.2-0.1,0.3-0.2l55.1-161.1l55.1,161.1c0,0.1,0.1,0.2,0.3,0.2h34.4
+                c0.1,0,0.2-0.1,0.3-0.2l78.2-226.8c0-0.1,0-0.2,0-0.2C2434.8,143.3,2434.7,143.3,2434.6,143.3z"/>
+            <path class="st1" d="M1565.9,306.8c-0.1-0.1-0.3-0.1-0.4,0c-19.1,17.8-36.5,28.9-64.5,28.9c-42.2,0-74-34.2-74-79.5v-0.6
+                c0-44.4,32.5-79.2,74-79.2c22.7,0,42.1,8.6,62.9,27.9c0.1,0.1,0.1,0.1,0.2,0.1c0.1,0,0.1,0,0.2-0.1l25.4-29.3
+                c0.1-0.1,0.1-0.3,0-0.4c-18.2-17.4-42.9-35.1-88.3-35.1c-32.6,0-62.3,12.2-83.8,34.3c-21,21.6-32.6,50.9-32.6,82.4v0.6
+                c0,31.5,11.6,60.8,32.7,82.3c21.3,21.8,50.4,33.7,82.1,33.7c20.1,0,37.4-3.5,52.8-10.8c13.4-6.3,25.7-15.6,38.8-29.2
+                c0.1-0.1,0.1-0.3,0-0.4L1565.9,306.8z M1416.4,337.3C1416.4,337.3,1416.4,337.3,1416.4,337.3
+                C1416.4,337.3,1416.4,337.3,1416.4,337.3z"/>
+            <path class="st1" d="M1969.3,139.4c-33,0-63.2,12.3-85.2,34.5c-21.4,21.7-33.2,50.9-33.2,82.2v0.6c0,31.3,11.7,60.3,32.8,81.9
+                c21.7,22.1,51.9,34.2,84.8,34.2c33,0,63.2-12.3,85.2-34.5c21.4-21.7,33.2-50.9,33.2-82.2v-0.6c0-31.3-11.7-60.3-32.8-81.9
+                C2032.4,151.6,2002.3,139.4,1969.3,139.4z M1893,255.5c0-45.1,32.5-79.2,75.6-79.2c42.8,0,76.3,35.1,76.3,79.8v0.6
+                c0,45-32.5,78.9-75.6,78.9c-43.5,0-76.3-34.2-76.3-79.5V255.5z"/>
+            <path class="st1" d="M2667.3,143.3h-38.9c-0.2,0-0.3,0.1-0.3,0.3v154.9L2508,143.4c-0.1-0.1-0.1-0.1-0.2-0.1h-36.7
+                c-0.2,0-0.3,0.1-0.3,0.3v225.2c0,0.2,0.1,0.3,0.3,0.3h38.9c0.2,0,0.3-0.1,0.3-0.3V209.3L2634,368.9c0.1,0.1,0.1,0.1,0.2,0.1h33.1
+                c0.2,0,0.3-0.1,0.3-0.3V143.5C2667.6,143.4,2667.5,143.3,2667.3,143.3z"/>
+            <path class="st1" d="M1765.7,283.6c34.3-10,53.2-34.3,53.2-68.4v-0.6c0-19.3-6.5-36.2-18.7-48.8c-15.1-14.8-37.7-22.6-65.2-22.6
+                h-100.4c-0.2,0-0.3,0.1-0.3,0.3v225.2c0,0.2,0.1,0.3,0.3,0.3h39.6c0.2,0,0.3-0.1,0.3-0.3v-78.2h49.1l55.2,78.4
+                c0.1,0.1,0.1,0.1,0.2,0.1h47c0,0,0,0,0,0c0.2,0,0.3-0.1,0.3-0.3c0-0.1,0-0.2-0.1-0.2L1765.7,283.6z M1674.5,179.8h57.3
+                c29.5,0,46.4,13.5,46.4,37v0.6c0,22.7-18.1,37.4-46,37.4h-57.6V179.8z"/>
+        </g>
+    </g>
+</g>
+<g id="Guides" class="st2">
+</g>
+</svg>
+
+
+            <h6 class="site-name"><%= @system_name %></h6>
+        </a>
+        
+        <div class="pull-right">
+            <% if user_signed_in? %>
+                <%= link_to "Log Out", destroy_user_session_path, method: :delete, :class => "loginout" %>
+                <span class="loginout"> - </span>
+                <%= link_to "#{current_user.email} #{current_user.portal_account_name}", "/users/edit", :class => "loginout" %>
+            <% end %>
+            <a class="tel" href="tel:1-855-93-FIBER">1-855-93-FIBER</a>
+        </div>
+        
+        <div class="navbar-wrap">
+            <button class="navbar-toggle" data-target=".bs-navbar-collapse" data-toggle="collapse" type="button">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <% if user_signed_in? %>
+              <nav id="mainnav" class="navbar-default collapse navbar-collapse bs-navbar-collapse" role="navigation">
+                  <ul class="nav navbar-nav pull-right">
+                      <% if current_user.internally_confirmed  && current_user.portal_account_id %>
+                          <% if request.url =~ /biz|quoting/i and current_user.quoting_enabled %>
+                             <li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="#">Quotes<span class="caret"></span></a>
+                              <ul class="dropdown-menu">
+                                <li><%= link_to "New Quote", "/portal_quotes/new" %></li>
+                                <li><%= link_to "List Quotes", "/portal_quotes" %></li>
+                              </ul>
+                            </li>
+                          <% elsif request.url =~ /ccfportaldev1|customer|partner/i and (current_user.customer_center_account or current_user.government_contract_or_agent_account) %>
+                            <% if current_user.my_portal_permissions(:has_invoices) %>
+                              <li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="#">Billing<span class="caret"></span></a>
+                              <ul class="dropdown-menu">
+                                <li><%= link_to "Billing", invoices_path %></li>
+                                <%  if current_user.legacy_fibertech_accounts?%>
+                                  <li><%= link_to "Legacy Fibertech Invoices", "/legacy_fibertech_invoice" %></li>
+                                <% end %>                                 
+                              </ul>
+                              </li>
+                            <% end %>
+                            <% if current_user.my_portal_permissions(:has_orders) %>
+                              <li><%= link_to "Orders", orders_path %></li>
+                            <% end %>
+                            <% if current_user.my_portal_permissions(:has_services) %>     
+                              <li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="#">Services<span class="caret"></span></a>
+                              <ul class="dropdown-menu">
+                                <li><%= link_to "Service View", services_path %></li>
+                                <li><%= link_to "Circuit View", circuits_path %></li>
+                                <%  if current_user.legacy_fibertech_monitoring?%>
+                                  <li><%= link_to "Legacy Monitoring View", legacy_ft_monitoring_path %></li>
+                                <% end %>
+                                <li><%= link_to "DDoS Circuits", "/managed_services" %></li>
+                                <% if current_user.has_soc_services %>  
+                                  <li><%= link_to "ONE Portal", "https://prod.cyflare.one/auth/login", :target => "_blank" %></li>
+                                <% end %>
+                              </ul>
+                              </li>
+                            <% end %>
+                            <%  if current_user.my_portal_permissions(:has_documents) && current_user.documents? %>
+                              <li><%= link_to "Documents", "/documents" %></li>
+                            <% end %>                   
+                            <% if current_user.my_portal_permissions(:has_create_noc_tickets) or  current_user.my_portal_permissions(:has_noc_tickets)%>
+                             <li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="#">Support<span class="caret"></span></a>
+                              <ul class="dropdown-menu">
+                                <% if current_user.my_portal_permissions(:has_create_noc_tickets) %> 
+                                 <li><%= link_to "Create Ticket", "/tickets/new" %></li>
+                                <% end %>
+                                <% if current_user.my_portal_permissions(:has_create_provisioning_tickets) %> 
+                                 <li><%= link_to "Create Prov Ticket", "/tickets/new_provisioning_ticket" %></li>
+                                <% end %>
+                                <% if current_user.my_portal_permissions(:has_create_soc_tickets) %> 
+                                 <li><%= link_to "Create SoC Ticket", "/tickets/new_soc_ticket" %></li>
+                                <% end %>                                
+                                <% if current_user.my_portal_permissions(:has_create_site_access_request) %> 
+                                 <li><%= link_to "Create Site Access Request", "/tickets/new_site_access_request" %></li>
+                                <% end %>
+                                <% if current_user.my_portal_permissions(:has_noc_tickets) %> 
+                                 <li><%= link_to "View Tickets", tickets_path %></li>                                  
+                                <% end %>                                
+                              </ul>
+                            </li>
+                            <% end %>
+                          <% elsif request.url =~ /performance/i and current_user.performance_center_account %>
+                            <li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="#">Services<span class="caret"></span></a>
+                              <ul class="dropdown-menu">
+                                <li><%= link_to "Service View", services_path %></li>
+                                <li><%= link_to "Circuit View", circuits_path %></li>
+                              </ul>
+                            </li>
+                          <% elsif request.url =~ /contractor/i and current_user.portal_account.contractor_account? %>
+                             <li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="#">As-built Drawings<span class="caret"></span></a>
+                              <ul class="dropdown-menu">
+                                <li><%= link_to "As-built Drawings", "/portal_cad_drawings" %></li>
+                                <li><%= link_to "As-built Drawings By Ticket", "/portal_cad_drawings/map" %></li>
+                                <% if request.url =~ /contractor/i and current_user.portal_account.contractor_account?  and current_user.cad_admin? %>
+                                  <li><%= link_to "As-built Drawings Admin Map", "/portal_cad_drawings/admin_map" %></li>                           
+                                <% end %>
+                              </ul>
+                            </li>
+                          <% end %>
+                          <% unless (request.url =~ /performance/i and current_user.performance_center_account) or (request.url =~ /contractor/i and current_user.portal_account.contractor_account?) %>
+                            <li><%= link_to "Account Team", contacts_path %></li>
+                          <% end %>
+                          <li><%= link_to "My Profile", "/users/edit" %></li>
+                      <% end %>
+                      <% if current_user.my_portal_permissions(:has_account_admin) %>
+                        <li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="#">Account Admin <span class="caret"></span></a>
+                            <ul class="dropdown-menu">
+                                <li><%= link_to "Manage Users", "/users_management" %></li>
+                            </ul>
+                        </li>                       
+                      <% end %>
+                      <% if current_user.admin %>                        
+                       <li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="#">Admin <span class="caret"></span></a>
+                            <ul class="dropdown-menu">
+                                <li><%= link_to "Users", users_path %></li>
+                                <li><%= link_to "Pending Users", "/users?pending=true" %></li>
+                                <li><%= link_to "Admin Users", "/users/admin_users" %></li>
+                                <li><%= link_to "Portal Accounts", portal_accounts_path %></li>
+                                <li><%= link_to "New Portal Account", new_portal_account_path %></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="#">User Activity<span class="caret"></span></a>
+                            <ul class="dropdown-menu">
+                                <li><%= link_to "All User Activity", "/users_management/user_activity" %></li>
+                                <li><%= link_to "Hourly", "/users_management/hourly_activity" %></li>
+                                <li><%= link_to "Daily", "/users_management/daily_activity" %></li>
+                                <li><%= link_to "Weekly", "/users_management/weekly_activity" %></li>                           
+                                <li><%= link_to "Monthly", "/users_management/monthly_activity" %></li>
+                            </ul>
+                        </li>
+                         <li class="dropdown"><a class="dropdown-toggle" data-toggle="dropdown" href="#">Portal Analytics<span class="caret"></span></a>
+                            <ul class="dropdown-menu">
+                                <li><%= link_to "Portal Analytics View", "/portal_analytics" %></li>
+                                <li><%= link_to "Portal Corrections", "/portal_analytics/audit" %></li>
+                            </ul>
+                        </li>                        
+                      <% end %>
+                  </ul>
+              </nav>
+            <% end %>
+        </div>
+    </header>
+</div>
+
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Crown Castle <%= @system_name %></title>
+  <%= render "layouts/includes/head_meta" %>  
+</head>
+<body>
+  <div class="wrap">
+      <%= render "layouts/includes/site_header" %>
+      <div class="container content row" id="home">
+        <% unless @browser_type == "mobile" %>
+          <% if @helpconfig %>
+            <span style="float:right;font-size: 18px;white-space: nowrap;margin-top: 3px;"><a href="#" data-toggle="lightbox" data-remote="<%= @helpconfig[:image] %>" class="img-responsive col-sm-4">How do I use this page?</a></span>
+          <% end %>
+        <% end %>
+        <%= yield %>
+  </div>
+  <%= render "layouts/includes/site_footer" %>
+  <script>
+    $(function(){
+      $('input, textarea').placeholder();
+    })
+  </script>
+
+  <script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+   
+    ga('create', 'UA-49182626-1', 'lightower.com');
+    ga('send', 'pageview');
+   
+  </script>
+
+<script type="text/javascript">
+    $(document).ready(function ($) {
+        $(document).delegate('*[data-toggle="lightbox"]', 'click', function(event) {
+            event.preventDefault();
+            return $(this).ekkoLightbox();
+        });
+    });
+</script>
+<script type="text/javascript" src="https://maps.googleapis.com/maps/api/js?v=3&key=AIzaSyAYCe6_mXItN6Lf6MsyPTPLL8zDiUOK7Os"></script>
+<script>
+(function(apiKey){
+    (function(p,e,n,d,o){var v,w,x,y,z;o=p[d]=p[d]||{};o._q=o._q||[];
+    v=['initialize','identify','updateOptions','pageLoad','track'];for(w=0,x=v.length;w<x;++w)(function(m){
+        o[m]=o[m]||function(){o._q[m===v[0]?'unshift':'push']([m].concat([].slice.call(arguments,0)));};})(v[w]);
+        y=e.createElement(n);y.async=!0;y.src='https://cdn.pendo.io/agent/static/'+apiKey+'/pendo.js';
+        z=e.getElementsByTagName(n)[0];z.parentNode.insertBefore(y,z);})(window,document,'script','pendo');
+
+        // This function creates visitors and accounts in Pendo
+        // You will need to replace <visitor-id-goes-here> and <account-id-goes-here> with values you use in your app
+        // Please use Strings, Numbers, or Bools for value types.
+        pendo.initialize({
+            visitor: {
+                id: <%= current_user ? current_user.id : '' %>
+                // id:    5435
+                // email: 'kavita.chitnis@crowncastle.com',
+                // full_name: 'Kavita Chitnis'
+                 // Required if user is logged in
+                // email:        // Recommended if using Pendo Feedback, or NPS Email
+                // full_name:    // Recommended if using Pendo Feedback
+                // role:         // Optional
+
+                // You can add any additional visitor level key-values here,
+                // as long as it's not one of the above reserved names.
+            },
+            account: {
+                id: <%= current_user ? current_user.portal_account.id : '' %>
+                // id:   1234,
+                // name: 'Bloomberg LP' // Highly recommended, required if using Pendo Feedback
+                // name:         // Optional
+                // is_paying:    // Recommended if using Pendo Feedback
+                // monthly_value:// Recommended if using Pendo Feedback
+                // planLevel:    // Optional
+                // planPrice:    // Optional
+                // creationDate: // Optional
+
+                // You can add any additional account level key-values here,
+                // as long as it's not one of the above reserved names.
+            }
+        });
+})('626dbfa3-aa70-4484-70be-d90b5eb02fcd');
+</script>
+</body>
+</html> 
+https://ccfportaldev1.us.crowncastle.com/users/sign_in
+
